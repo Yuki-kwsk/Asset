@@ -11,11 +11,11 @@
 # 神器のID (int) スプレッドシートの値を入れる
     data modify storage asset:artifact ID set value 1413
 # 神器のベースアイテム
-    data modify storage asset:artifact Item set value carrot_on_a_stick
+    data modify storage asset:artifact Item set value 
 # 神器の名前 (TextComponentString)
-    data modify storage asset:artifact Name set value "ライター"
+    data modify storage asset:artifact Name set value 
 # 神器の説明文 (TextComponentString[])
-    data modify storage asset:artifact Lore set value ["火をつけるための神器。","右クリックで火をつけることができる。"]
+    data modify storage asset:artifact Lore set value []
 # 消費アイテム ({Item: TextComponent, Count: int, Extra?: TextComponent}) (オプション)
     # data modify storage asset:artifact ConsumeItem.Item set value '{"translate":"item.minecraft.stick"}'
     # data modify storage asset:artifact ConsumeItem.Count set value 1
